@@ -1,7 +1,7 @@
 import React from "react";
 import Login from "../components/Login";
 
-function Login() {
+function LoginCard() {
   return (
     <div className="flex items-center justify-center min-h-screen bg-gray-950">
       <Login />
@@ -9,4 +9,4 @@ function Login() {
   );
 }
 
-export default Login;
+export default LoginCard;
